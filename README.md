@@ -154,4 +154,4 @@ If one of these saved you an hour, a ⭐ helps other people find it.
 
 ## License
 
-MIT. Built by [Abhineet Sharma](https://www.linkedin.com/in/abhineet-sharma-).
+MIT. Built by [Abhineet Sharma](https://www.linkedin.com/in/abhineet-sharma-) with [Claude](https://claude.ai).
