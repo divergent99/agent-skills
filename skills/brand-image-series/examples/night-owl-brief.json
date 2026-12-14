@@ -1,0 +1,48 @@
+{
+  "brand": "Night Owl Roasters",
+  "subject": "a small-batch coffee roaster for people who work late",
+  "look": "vhs-cover",
+  "brand_notes": "Mascot is a round-eyed cartoon owl wearing headphones. Product is a matte navy coffee bag with an orange label",
+  "model": "flash",
+  "size": "1K",
+  "pieces": [
+    {
+      "id": "hero",
+      "aspect": "2:3",
+      "scene": "The navy coffee bag stands on a rain-wet rooftop at midnight, the owl mascot perched on top of it, a neon city skyline glowing behind",
+      "copy": {
+        "title": "NIGHT OWL",
+        "tagline": "Brewed for the late shift",
+        "badge": "NEW ROAST"
+      }
+    },
+    {
+      "id": "decaf",
+      "aspect": "2:3",
+      "scene": "A cream-colored decaf bag on a nightstand next to a glowing desk lamp, the owl mascot yawning beside it",
+      "copy": {
+        "title": "NIGHT OWL",
+        "tagline": "Decaf for the last chapter",
+        "badge": "DECAF"
+      }
+    },
+    {
+      "id": "story",
+      "aspect": "9:16",
+      "scene": "The owl mascot rides a neon motorbike down an empty highway at night carrying the coffee bag in a basket",
+      "copy": {
+        "title": "NIGHT OWL",
+        "tagline": "Free delivery after 10pm"
+      }
+    },
+    {
+      "id": "banner",
+      "aspect": "16:9",
+      "scene": "Three coffee bags lined up on a diner counter at 2am, a steaming mug in front, a rain-streaked window behind showing blurred neon city lights, plain walls with no posters or signs",
+      "copy": {
+        "title": "NIGHT OWL",
+        "tagline": "Three roasts. Zero sleep."
+      }
+    }
+  ]
+}
